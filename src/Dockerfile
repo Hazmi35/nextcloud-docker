@@ -1,6 +1,6 @@
 # TAGS: latest
 # PLATFORMS: linux/amd64, linux/arm64
-FROM docker.io/library/nextcloud:35.0.4@sha256:f5c16074b7ddf0b82f2a66083470067198480dfdf20eb3026b832cb0b70922f0 AS base
+FROM docker.io/library/nextcloud:35.0.4@sha256:044e69b7758f478c7498e4a584e3c9e1c852f7a64d337e57613d79642cf81a50 AS base
 
 FROM base AS builder
 
